@@ -1,0 +1,1 @@
+Here is information about all the changes and tweaks that are contained within the Serene Datapack.
